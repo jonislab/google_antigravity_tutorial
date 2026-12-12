@@ -83,7 +83,7 @@ Expected output:
 - **Python 3.10+** on `PATH`
 - **FFmpeg & FFprobe** on `PATH` (used by `audio-prep` and `media-normalize`)
 - **DaVinci Resolve Studio** (for `timeline-agent` MCP automation)
-- **Optional:** Local **Voicebox** (`http://127.0.0.1:17493`) and **Blender** (`uvx blender-mcp`)
+
 
 ---
 
